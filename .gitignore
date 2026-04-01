@@ -1,0 +1,12 @@
+# Intellij files
+.idea
+*iml
+target/
+
+# Maven build output target/
+
+#Logs
+*.log
+
+# Environment variable
+.env
